@@ -1,0 +1,13 @@
+name: github_releases_download_stats_dev
+
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+    - requests    
+    - pandas
+    - matplotlib
+    - ipython
+    - black
+    - flake8
+    - pre-commit
